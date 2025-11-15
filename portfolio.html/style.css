@@ -1,0 +1,144 @@
+/* ===============================
+   GENERAL RESET
+================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===============================
+   BODY STYLES
+================================= */
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* ===============================
+   HEADINGS
+================================= */
+h1, h2, h3, h4, h5, h6 {
+    margin-bottom: 15px;
+    color: #222;
+}
+
+/* ===============================
+   PARAGRAPHS
+================================= */
+p {
+    margin-bottom: 15px;
+}
+
+/* ===============================
+   LINKS
+================================= */
+a {
+    color: #3498db;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #1d6fa5;
+}
+
+/* ===============================
+   BUTTONS
+================================= */
+button, .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover, .btn:hover {
+    background-color: #1d6fa5;
+}
+
+/* ===============================
+   IMAGES
+================================= */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ===============================
+   CONTAINER
+================================= */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ===============================
+   HEADER
+================================= */
+header {
+    background-color: #3498db;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+/* ===============================
+   FOOTER
+================================= */
+footer {
+    background-color: #222;
+    color: #eee;
+    padding: 15px 0;
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* ===============================
+   FORMS
+================================= */
+input, textarea, select {
+    padding: 10px;
+    margin-bottom: 15px;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+/* ===============================
+   SIMPLE GRID (2 COLUMNS)
+================================= */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: -10px;
+}
+
+.col {
+    flex: 1;
+    padding: 10px;
+    min-width: 250px;
+}
+
+/* ===============================
+   MEDIA QUERIES
+================================= */
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+    }
+}
